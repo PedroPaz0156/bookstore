@@ -26,6 +26,7 @@ services:
 
 volumes:
   postgres_data:
+  app_data:
 
 networks:
   backend:
